@@ -1,0 +1,64 @@
+[package]
+name = "translate_type"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# GUI框架
+eframe = { version = "0.29", features = ["persistence"] }
+egui = "0.29"
+egui-winit = "0.29"
+
+# 全局快捷键
+global-hotkey = "0.6"
+
+# 剪贴板操作
+arboard = "3.4"
+
+# HTTP请求
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+tokio = { version = "1.42", features = ["full"] }
+
+# 序列化
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# 配置文件
+directories = "5.0"
+
+# 加密（用于API密钥等）
+md5 = "0.7"
+sha2 = "0.10"
+hmac = "0.12"
+hex = "0.4"
+
+# 时间处理
+chrono = "0.4"
+
+# Windows API
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_System_DataExchange",
+    "Win32_Graphics_Gdi",
+    "Win32_Globalization",
+] }
+enigo = "0.2"
+
+# UUID生成
+uuid = { version = "1.11", features = ["v4"] }
+
+# URL编码
+urlencoding = "2.1"
+
+# Base64
+base64 = "0.22"
+
+[build-dependencies]
+winres = "0.1"
+
+[[bin]]
+name = "translate_type"
+path = "src/main.rs"
