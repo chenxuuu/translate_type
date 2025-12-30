@@ -9,6 +9,8 @@
 
 一款便捷的 Windows 实时翻译工具，支持在任意文本框中按快捷键触发翻译。
 
+![截图](./assets/Screenbits%202025-12-30_095327.gif)
+
 ### 功能特点
 
 - ✨ **全局快捷键**: 在任意应用的文本框中按快捷键即可触发翻译
@@ -100,6 +102,8 @@ src/
 ## English
 
 A convenient Windows real-time translation tool that allows you to trigger translation with a hotkey in any text field.
+
+![Screenshot](./assets/Screenbits%202025-12-30_095327.gif)
 
 ### Features
 
